@@ -20,7 +20,7 @@ These slots then have stat bonuses, for example if you had 1 slot in vitality, 2
 ### "Magic ability"
 To top it all off, you can select one magical ability that your creature will have. They all have different cooldowns. These include but are not limited to:
 - An AOE healing drop-off ability, leaving a circle of healing for your teammates on the floor, remaining for some seconds before disappearing again
-- A spin-attack ability making your creature spin in a circle for a couple seconds hitting everything in its path and dealing small but constant damage.
+- A spin-attack ability making your creature spin in a circle for a couple seconds hitting everything in its path and dealing small but constant damage
 
 
 ## Fighting phase
