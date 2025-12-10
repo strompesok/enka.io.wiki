@@ -1,14 +1,12 @@
 * [**🎉Homepage**](https://github.com/strompesok/enka.io/wiki)
 
-* [**🎉Games**](https://github.com/strompesok/enka.io/wiki/%F0%9F%8E%89-Game-1)
+* [**🎉Games**](https://github.com/strompesok/enka.io/wiki/Games)
 
-> * [Game 1](https://github.com/strompesok/enka.io/wiki/%F0%9F%8E%89-Game-1)
->>  * [Game Design](https://github.com/strompesok/enka.io/wiki/%F0%9F%8E%89-Game-1)
->> * [Artstyle](https://github.com/strompesok/enka.io/wiki/%F0%9F%8E%89-Game-1)
-> * [Game 2](https://github.com/strompesok/enka.io/wiki/%F0%9F%8E%89-Game-1)
->>  * [Game Design](https://github.com/strompesok/enka.io/wiki/%F0%9F%8E%89-Game-1)
->> * [Artstyle](https://github.com/strompesok/enka.io/wiki/%F0%9F%8E%89-Game-1)
-> * [Game 3](https://github.com/strompesok/enka.io/wiki/%F0%9F%8E%89-Game-1)
->>  * [Game Design](https://github.com/strompesok/enka.io/wiki/%F0%9F%8E%89-Game-1)
->> * [Artstyle](https://github.com/strompesok/enka.io/wiki/%F0%9F%8E%89-Game-1)
+> * [💬 Occultist](https://github.com/strompesok/enka.io/wiki/Occultist)
+>>  * [Game Design](https://github.com/strompesok/enka.io/wiki/Occultist/Game-Design)
+>> * [Artstyle](https://github.com/strompesok/enka.io/wiki/Occultist/Artstyle)
+
+> * [🧬 Petri dish](https://github.com/strompesok/enka.io/wiki/Petri-dish)
+>>  * [Game Design](https://github.com/strompesok/enka.io/wiki/Petri-dish/Game-design)
+>> * [Artstyle](https://github.com/strompesok/enka.io/wiki/Petri-dish/Artstyle)
 
