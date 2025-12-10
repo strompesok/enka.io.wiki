@@ -1,6 +1,6 @@
 * [**🎉 Homepage**](https://github.com/strompesok/enka.io/wiki)
 
-* [**🎉 Games**](https://github.com/strompesok/enka.io/wiki/Games)
+* [**🖊️ Design Philosophies**](https://github.com/strompesok/enka.io/wiki/Design-Philosophies)
 
 > * [💬 Occultist](https://github.com/strompesok/enka.io/wiki/Occultist)
 >>  * [Game Design](https://github.com/strompesok/enka.io/wiki/Occultist/Game-Design)
