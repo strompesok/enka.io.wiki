@@ -43,6 +43,6 @@ The main appeal of Petri Dish is definitely the team composition element of it. 
 - Until Petri Dish, no game has been realtime
   - The server might get overloaded faster
   - Probably needs a reformed server-side architecture to account for this
-  - This is not so much a downside or a problem at all though, as it was already a plan to even have physics based games on Enka.io, which will most definitely overload the server a lot more, and require a different structure to the backend.
+  - This is not so much a downside or a problem at all though, as it was already a plan to even have physics based games on Enka.io, which will most definitely overload the server a lot more, and require a different structure to the backend
 - A skill based game can be infuriating, and not fun for the general audience Enka.io is striving to appeal to
-  - This is why we decided to implement the limb-locking mechanic, as to keep it all fun and games. That should lowkey be our slogan.
+  - This is why we decided to implement the limb-locking mechanic, as to keep it all fun and games. That should lowkey be our slogan
