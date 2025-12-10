@@ -2,6 +2,7 @@
 
 * [**🖊️ Design Philosophies**](https://github.com/strompesok/enka.io/wiki/Design-Philosophies)
 
+Games:
 * [💬 Occultist](https://github.com/strompesok/enka.io/wiki/Occultist)
 > * [Game Design](https://github.com/strompesok/enka.io/wiki/Occultist/Game-Design)
 > * [Artstyle](https://github.com/strompesok/enka.io/wiki/Occultist/Artstyle)
