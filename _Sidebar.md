@@ -8,6 +8,6 @@ Games:
 > * [Artstyle](https://github.com/strompesok/enka.io/wiki/Occultist-Artstyle)
 
 * [🧬 Petri dish](https://github.com/strompesok/enka.io/wiki/Petri-dish)
-> * [Game Design](https://github.com/strompesok/enka.io/wiki/Petri-dish-Game-design)
+> * [Game Design](https://github.com/strompesok/enka.io/wiki/Petri-dish-%E2%80%90-Design)
 > * [Artstyle](https://github.com/strompesok/enka.io/wiki/Petri-dish-Artstyle)
 
