@@ -1,2 +1,2 @@
-sidebar ??
-{homepage link}
+* sidebar ??* 
+* {homepage link}
