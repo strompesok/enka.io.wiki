@@ -1,5 +1,4 @@
  * [**🎉Homepage**](https://github.com/strompesok/enka.io/wiki)
-> * [What is Enka.io?](https://github.com/strompesok/enka.io/wiki/%F0%9F%8E%89-Game-1)
 * [**🎉Games**](https://github.com/strompesok/enka.io/wiki/%F0%9F%8E%89-Game-1)
 > * [Game 1](https://github.com/strompesok/enka.io/wiki/%F0%9F%8E%89-Game-1)
 >>  * [Game Design](https://github.com/strompesok/enka.io/wiki/%F0%9F%8E%89-Game-1)
